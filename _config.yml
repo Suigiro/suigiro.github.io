@@ -1,3 +1,10 @@
-title: Luiz Fernando de Souza
-description: Desenvolvedor Full Stack | São Paulo, SP
-theme: minima
+title: Luiz Fernando Souza
+description: >
+  Desenvolvedor Sênior | PHP • Laravel • Vue.js • AngularJS • Blockchain | Full Stack
+  <br><br>
+  📍 São Paulo, SP<br>
+  📱 (11) 99567-3144<br>
+  ✉️ <a href="mailto:luizmilenium@gmail.com">luizmilenium@gmail.com</a><br>
+  🔗 <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+theme: jekyll-theme-minimal
+logo: /assets/img/foto.jpg # Descomente esta linha caso adicione uma foto de perfil no repositório
