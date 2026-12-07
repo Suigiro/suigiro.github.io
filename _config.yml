@@ -6,5 +6,7 @@ description: >
   📱 (11) 99567-3144<br><br>
   ✉️ <a href="mailto:luizmilenium@gmail.com">luizmilenium@gmail.com</a><br>
   🔗 <a href="https://linkedin.com/in/luiz-fernando-souza-19080025/" target="_blank">LinkedIn</a>
-theme: jekyll-theme-minimal
+theme: pages-themes/modernist@v0.2.0
+plugins:
+- jekyll-remote-theme
 logo: /assets/img/foto.jpg # Descomente esta linha caso adicione uma foto de perfil no repositório
